@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: springboot-mcp-server
+  datasource:
+    url: ${MONGO_DB_URL}
+
+server:
+  port: 9345
